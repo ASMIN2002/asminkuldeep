@@ -1,0 +1,1 @@
+import{t as e}from"./index-BBX4EXLY.js";var t=e();function n({title:e,subtitle:n}){return(0,t.jsxs)(`div`,{className:`section-title`,children:[(0,t.jsx)(`h2`,{children:e}),n&&(0,t.jsx)(`p`,{children:n}),(0,t.jsx)(`span`,{className:`section-line`})]})}export{n as t};

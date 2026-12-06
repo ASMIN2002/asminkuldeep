@@ -34,10 +34,14 @@ export default function ChatWindow() {
             });
             const data = await res.json();
             setTyping(false);
+            if (!res.ok) {
+                setMessages((prev) => [...prev, { from: "ai", text: `Error: ${data.error || res.status}` }]);
+                return;
+            }
             setMessages((prev) => [...prev, { from: "ai", text: data.reply || "I'm not sure about that. Try asking about Asmin's skills, projects, or experience." }]);
-        } catch {
+        } catch (err) {
             setTyping(false);
-            setMessages((prev) => [...prev, { from: "ai", text: "I'm having trouble connecting right now. Try asking about Asmin's skills, projects, or experience." }]);
+            setMessages((prev) => [...prev, { from: "ai", text: `Connection failed: ${err.message}` }]);
         }
     };
     const handleSubmit = (e) => {

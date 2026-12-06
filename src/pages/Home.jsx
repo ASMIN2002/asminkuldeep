@@ -5,6 +5,7 @@ import profile from "../assets/Asmin2.jpeg";
 import heepit from "../assets/Asmin1.jpeg";
 import { FaJava, FaReact, FaLeaf, FaRocket } from "react-icons/fa";
 import "../pagesstyle/Home.css";
+
 const roles = ["Java Full Stack Developer", "React Developer", "Spring Boot Enthusiast", "Founder of HEEPIT"];
 const marqueeItems = ["Java", "Spring Boot", "React.js", "JDBC", "MySQL", "MongoDB", "JavaScript", "Capacitor", "Netlify", "Python"];
 const floats = [
@@ -13,10 +14,12 @@ const floats = [
     { label: "Spring", icon: <FaLeaf />, cls: "home-float-3" },
     { label: "HEEPIT", icon: <FaRocket />, cls: "home-float-4" },
 ];
+
 export default function Home() {
     const [roleIndex, setRoleIndex] = useState(0);
     const [text, setText] = useState("");
     const [deleting, setDeleting] = useState(false);
+
     useEffect(() => {
         const current = roles[roleIndex];
         const speed = deleting ? 45 : 85;
@@ -34,6 +37,7 @@ export default function Home() {
         }, speed);
         return () => clearTimeout(timeout);
     }, [text, deleting, roleIndex]);
+
     return (
         <>
             <section className="home">
@@ -66,6 +70,14 @@ export default function Home() {
                             <div className="home-cta">
                                 <Button to="/projects">View Projects</Button>
                                 <Button to="/contact" variant="outline">Contact Me</Button>
+                                <a
+                                    href="https://asmingd.netlify.app/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="btn btn-outline"
+                                >
+                                    My UI/UX Work ↗
+                                </a>
                             </div>
                             <div className="home-stats">
                                 <div><strong>3+</strong><span>Projects</span></div>
@@ -90,6 +102,7 @@ export default function Home() {
                     <a href="#home-marquee">↓</a>
                 </div>
             </section>
+
             <div className="container">
                 <div className="home-marquee" id="home-marquee">
                     <div className="marquee-track">
@@ -99,6 +112,7 @@ export default function Home() {
                     </div>
                 </div>
             </div>
+
             <section className="home-about reveal">
                 <div className="container home-about-inner">
                     <div className="home-about-text">
@@ -124,6 +138,7 @@ export default function Home() {
                     </div>
                 </div>
             </section>
+
             <section className="home-featured reveal">
                 <div className="container">
                     <h2>Featured Project</h2>
@@ -147,6 +162,7 @@ export default function Home() {
                     </div>
                 </div>
             </section>
+
             <section className="home-cta-final reveal">
                 <div className="container">
                     <h2>Let's build something great.</h2>

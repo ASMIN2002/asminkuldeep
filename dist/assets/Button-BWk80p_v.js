@@ -1,0 +1,1 @@
+import{d as e,t}from"./index-BBX4EXLY.js";var n=t();function r({children:t,to:r,href:i,variant:a=`primary`}){let o=`btn btn-${a}`;return r?(0,n.jsx)(e,{to:r,className:o,children:t}):i?(0,n.jsx)(`a`,{href:i,className:o,target:`_blank`,rel:`noopener noreferrer`,children:t}):(0,n.jsx)(`button`,{className:o,children:t})}export{r as t};

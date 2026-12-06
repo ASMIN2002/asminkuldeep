@@ -1,0 +1,21 @@
+{
+	"dbConnectionString": "postgres://postgres@localhost:54251/postgres",
+	"geolocation": {
+		"data": {
+			"city": "Bhubaneswar",
+			"country": {
+				"code": "IN",
+				"name": "India"
+			},
+			"subdivision": {
+				"code": "OD",
+				"name": "Odisha"
+			},
+			"timezone": "Asia/Kolkata",
+			"latitude": 20.2706,
+			"longitude": 85.8334,
+			"postalCode": "752101"
+		},
+		"timestamp": 1793600751668
+	}
+}
